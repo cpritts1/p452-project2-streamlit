@@ -1,0 +1,7 @@
+streamlit
+numpy
+scipy
+matplotlib
+pandas
+# Optional for local advanced ED; may be difficult on Streamlit Cloud:
+# quspin
